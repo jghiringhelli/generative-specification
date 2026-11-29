@@ -19,7 +19,7 @@ A system that passes all unit tests can still have look-ahead bias in a backtest
 
 ## Relevant Tag
 
-`FINTECH` — add to `forgecraft.yaml` tags to activate fintech-specific gates and guidance.
+`FINTECH` tag and the `domains/finance/` folder of the [gate library](https://github.com/pragma-works/quality-gates/tree/master/domains/finance) hold the fintech-specific gates.
 
 ## Active Quality Gates
 
@@ -27,11 +27,11 @@ Gates from the universal library that apply with high priority to FINTECH projec
 
 | Gate | Why it matters here |
 |---|---|
-| [npm-audit-no-high-cve](../quality-gates/gates/npm-audit-no-high-cve.yaml) | Financial data libraries are high-value CVE targets |
-| [no-hardcoded-secrets](../quality-gates/gates/no-hardcoded-secrets.yaml) | API keys for market data, exchange connections |
-| [environment-variables-config](../quality-gates/gates/environment-variables-config.yaml) | Exchange endpoints, risk thresholds, fee structures |
-| [adr-files-emitted](../quality-gates/gates/adr-files-emitted.yaml) | Regulatory bodies require documented decision rationale |
-| [conventional-commits](../quality-gates/gates/conventional-commits.yaml) | Audit trail requires traceable change history |
+| [npm-audit-no-high-cve](https://github.com/pragma-works/quality-gates/blob/master/gates/security/npm-audit-no-high-cve.yaml) | Financial data libraries are high-value CVE targets |
+| [no-hardcoded-secrets](https://github.com/pragma-works/quality-gates/blob/master/gates/security/no-hardcoded-secrets.yaml) | API keys for market data, exchange connections |
+| [environment-variables-config](https://github.com/pragma-works/quality-gates/blob/master/gates/environment-hygiene/environment-variables-config.yaml) | Exchange endpoints, risk thresholds, fee structures |
+| [adr-files-emitted](https://github.com/pragma-works/quality-gates/blob/master/gates/documentation/adr-files-emitted.yaml) | Regulatory bodies require documented decision rationale |
+| [conventional-commits](https://github.com/pragma-works/quality-gates/blob/master/gates/universal/conventional-commits.yaml) | Audit trail requires traceable change history |
 
 ### Domain-Specific Gates Needed (Contribution Targets)
 

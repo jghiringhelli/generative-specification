@@ -101,7 +101,7 @@ The [`quality-gates/`](/quality-gates/) directory is an open library of structur
 A note on classification: the library files some gates under a different property than the grouping above (for example `no-any-type` under Bounded, `typescript-strict-mode` under Executable). The grouping here follows what each gate defends in the method; the library follows its schema. Composable is the least represented property and the highest-value place to contribute.
 
 [Browse the library](/quality-gates/){: .btn .btn-primary .mr-2 }
-[How to contribute a gate](https://github.com/jghiringhelli/generative-specification/blob/main/quality-gates/CONTRIBUTING.md){: .btn }
+[How to contribute a gate](https://github.com/pragma-works/quality-gates/blob/master/CONTRIBUTING.md){: .btn }
 
 ## What gates do not claim
 

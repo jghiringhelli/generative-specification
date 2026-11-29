@@ -27,10 +27,10 @@ Storycraft (a GS + ForgeCraft reference project) is the working prototype of thi
 
 | Gate | Why it matters here |
 |---|---|
-| [coverage-threshold-80](../quality-gates/gates/coverage-threshold-80.yaml) | The generation pipeline logic is fully testable; only the final artifact is subjective |
-| [no-hardcoded-secrets](../quality-gates/gates/no-hardcoded-secrets.yaml) | LLM API keys, content moderation service keys |
-| [environment-variables-config](../quality-gates/gates/environment-variables-config.yaml) | Model IDs, temperature, token limits, rubric thresholds |
-| [adr-files-emitted](../quality-gates/gates/adr-files-emitted.yaml) | Aesthetic decisions (genre, tone, POV) require documented rationale |
+| [coverage-threshold-80](https://github.com/pragma-works/quality-gates/blob/master/gates/test-quality/coverage-threshold-80.yaml) | The generation pipeline logic is fully testable; only the final artifact is subjective |
+| [no-hardcoded-secrets](https://github.com/pragma-works/quality-gates/blob/master/gates/security/no-hardcoded-secrets.yaml) | LLM API keys, content moderation service keys |
+| [environment-variables-config](https://github.com/pragma-works/quality-gates/blob/master/gates/environment-hygiene/environment-variables-config.yaml) | Model IDs, temperature, token limits, rubric thresholds |
+| [adr-files-emitted](https://github.com/pragma-works/quality-gates/blob/master/gates/documentation/adr-files-emitted.yaml) | Aesthetic decisions (genre, tone, POV) require documented rationale |
 
 ### Domain-Specific Gates Needed (Contribution Targets)
 
