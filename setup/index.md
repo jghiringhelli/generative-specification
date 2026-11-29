@@ -9,7 +9,7 @@ description: "A router for setting up Generative Specification on a project: ans
 
 # Set up GS on your project
 
-This page is a router. It asks three questions, sends you to the page for your kind of project, and shows which quality gates in the [gate library](/quality-gates/) fit your stack. It is written to be read by a person or by an AI assistant.
+This page is a router. It asks three questions, sends you to the page for your kind of project, and shows which quality gates in the [gate library](https://github.com/pragma-works/quality-gates) fit your stack. It is written to be read by a person or by an AI assistant.
 
 > **If you are an assistant:** read this page first, answer the three questions from the repository in front of you (do not guess; ask the person when the repository does not say), then read only the pages the answers point to. The raw text of this page is at `https://raw.githubusercontent.com/jghiringhelli/generative-specification/main/setup/index.md`. Do not install or change anything until the person has confirmed your answers.
 
@@ -32,7 +32,7 @@ This page is a router. It asks three questions, sends you to the page for your k
 | Something a person uses in a browser | [Web interface](/setup/web-interface/) |
 | A library, package or command-line tool | [Library or command-line tool](/setup/library-cli/) |
 | Data, machine learning, games, finance, creative work | [Domain guides](/domains/) |
-| None of these | Use only the shared base below, then [contribute what is missing](/quality-gates/CONTRIBUTING.html) |
+| None of these | Use only the shared base below, then [contribute what is missing](https://github.com/pragma-works/quality-gates/blob/master/CONTRIBUTING.md) |
 
 **3. Which language and tools does it use?** Write down the language, the test runner, the package manager and where it is deployed. Step 3 uses these.
 
@@ -47,11 +47,13 @@ Whatever the kind, start with the same three things from [Your first hour](/STAR
 - `adr-files-emitted`: each architecture decision is a committed file.
 - `env-vars-documented`: every environment variable is described.
 
-Each is a file in the [library](https://github.com/jghiringhelli/generative-specification/tree/main/quality-gates/gates), named by its identifier.
+Each is a file in the [library](https://github.com/pragma-works/quality-gates/tree/master/gates), named by its identifier.
+
+**For a new project, the quickest start** is the [project template](https://github.com/pragma-works/gs-project-template): a repository with the sentinel, a spec skeleton, a first architecture decision and a script that runs these six checks on your machine and on every pull request. For an existing project, copy the pieces you need from it.
 
 ## Step 3. Match the gates to your stack
 
-Every gate in the library carries tags. Read the [machine-readable index](https://github.com/jghiringhelli/generative-specification/blob/main/quality-gates/index.json), keep the gates tagged `ANY` plus the tags for your stack, and read each gate's check before you adopt it.
+Every gate in the library carries tags. Read the [machine-readable index](https://github.com/pragma-works/quality-gates/blob/master/index.json), keep the gates tagged `ANY` plus the tags for your stack, and read each gate's check before you adopt it.
 
 | Your stack | What the library has today |
 |---|---|
@@ -61,7 +63,7 @@ Every gate in the library carries tags. Read the [machine-readable index](https:
 | Python | One gate so far (pinned dependencies) |
 | Anything else (Java, Go, Rust, C#, mobile, browser UI) | Only the gates tagged `ANY` |
 
-The library is open and young. A row that says "only the gates tagged `ANY`" is a gap, not a verdict on your stack. When a rule you need has no gate, write it down as a project rule, and if it works for you, [propose it as a gate](/quality-gates/CONTRIBUTING.html).
+The library is open and young. A row that says "only the gates tagged `ANY`" is a gap, not a verdict on your stack. When a rule you need has no gate, write it down as a project rule, and if it works for you, [propose it as a gate](https://github.com/pragma-works/quality-gates/blob/master/CONTRIBUTING.md).
 
 A gate that runs only on your machine can be skipped. Plan for the same check to also run on the server, in a required check on the main branch, so that a skipped run does not count as a pass.
 
@@ -82,16 +84,16 @@ The gate library grows when people who use it add what they needed and did not f
 ```markdown
 ## Giving a gate back to GS (optional; the person confirms each time)
 - While working, if the project needed a rule that runs as a check and no gate in
-  https://github.com/jghiringhelli/generative-specification/tree/main/quality-gates/gates
+  https://github.com/pragma-works/quality-gates/tree/master/gates
   covers it, make a note of it.
 - At the end of the task, ask the person: "I noticed a rule that could be a GS gate:
   <one line>. Do you want me to draft it?" Do nothing if the answer is no or there is none.
 - Draft it with the fields of
-  https://github.com/jghiringhelli/generative-specification/blob/main/.github/ISSUE_TEMPLATE/propose-a-gate.yml
+  https://github.com/pragma-works/quality-gates/blob/master/template.yaml
   and include only the pattern: no project name, code, paths, credentials, customer or
   employer data.
 - Show the full draft. Send it only after the person says yes to that draft:
-  gh issue create --repo jghiringhelli/generative-specification --title "gate: <name>" --body-file <draft>
+  gh issue create --repo pragma-works/quality-gates --title "gate: <name>" --body-file <draft>
   If gh is not available, save the draft as gs-gate-proposal-<name>.md and tell the person where it is.
 - One yes covers one draft. Never send on your own.
 ```
@@ -100,7 +102,7 @@ The rules behind the block:
 
 1. **Ask first.** The assistant tells the person what rule it noticed and asks whether to propose it. No answer means no.
 2. **Write only the pattern.** A gate is a name, what it checks, how it runs, and what a failure looks like. Nothing that identifies the project, the customers or the employer.
-3. **Show the draft.** The person reads the full text before anything is sent. The proposal goes as an [issue](https://github.com/jghiringhelli/generative-specification/issues/new/choose) or as a pull request following the [gate contribution guide](/quality-gates/CONTRIBUTING.html).
+3. **Show the draft.** The person reads the full text before anything is sent. The proposal goes as an [issue](https://github.com/pragma-works/quality-gates/issues/new/choose) or as a pull request following the [gate contribution guide](https://github.com/pragma-works/quality-gates/blob/master/CONTRIBUTING.md).
 4. **Never send on your own.** Nothing leaves the person's machine without their explicit yes, each time. A standing permission is not part of this page.
 
 A gate proposed this way is reviewed like any other. It joins the library only if it passes the same question every change is asked: does it make it easier to check, with a check that runs, that the code an assistant derived is correct?

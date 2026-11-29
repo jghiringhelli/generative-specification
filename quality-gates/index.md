@@ -11,10 +11,12 @@ description: "The open community library of structured quality gates for Generat
 
 An open, community-contributed library of quality gates: deterministic, non-LLM checks that turn a written rule into something the build can refuse. Each gate is one YAML file, mapped to a [rubric](/method/rubric/) property, validated against a shared schema.
 
-- [Browse the gates](https://github.com/jghiringhelli/generative-specification/tree/main/quality-gates/gates) (one file per gate)
-- [The schema](https://github.com/jghiringhelli/generative-specification/blob/main/quality-gates/schema.yaml) every gate must satisfy
-- [The registry index](https://github.com/jghiringhelli/generative-specification/blob/main/quality-gates/index.json) (machine-readable)
-- [How to contribute a gate](https://github.com/jghiringhelli/generative-specification/blob/main/quality-gates/CONTRIBUTING.md), by pull request
+The library now lives in its own repository, [pragma-works/quality-gates](https://github.com/pragma-works/quality-gates), with 103 gates, one schema and a validator. The table at the end of this page is the earlier copy kept on this site and is no longer updated by hand.
+
+- [Browse the gates](https://github.com/pragma-works/quality-gates/tree/master/gates) (one file per gate)
+- [The schema](https://github.com/pragma-works/quality-gates/blob/master/schema.json) every gate must satisfy
+- [The registry index](https://github.com/pragma-works/quality-gates/blob/master/index.json) (machine-readable)
+- [How to contribute a gate](https://github.com/pragma-works/quality-gates/blob/master/CONTRIBUTING.md), by pull request or issue
 
 For how gates fit the method, and the standard tools behind each property, see [Quality gates](/method/gates/).
 
