@@ -23,9 +23,9 @@ Games have hard **frame budget constraints** and **emergent behavior** from phys
 
 | Gate | Why it matters here |
 |---|---|
-| [no-circular-dependencies](../quality-gates/gates/no-circular-dependencies.yaml) | Circular deps in game systems cause initialization-order crashes |
-| [no-hardcoded-secrets](../quality-gates/gates/no-hardcoded-secrets.yaml) | API keys for analytics, leaderboards, cloud saves |
-| [environment-variables-config](../quality-gates/gates/environment-variables-config.yaml) | Frame budget thresholds, physics substep counts, draw call limits |
+| [no-circular-dependencies](https://github.com/pragma-works/quality-gates/blob/master/gates/code-quality/no-circular-dependencies.yaml) | Circular deps in game systems cause initialization-order crashes |
+| [no-hardcoded-secrets](https://github.com/pragma-works/quality-gates/blob/master/gates/security/no-hardcoded-secrets.yaml) | API keys for analytics, leaderboards, cloud saves |
+| [environment-variables-config](https://github.com/pragma-works/quality-gates/blob/master/gates/environment-hygiene/environment-variables-config.yaml) | Frame budget thresholds, physics substep counts, draw call limits |
 
 ### Domain-Specific Gates Needed (Contribution Targets)
 

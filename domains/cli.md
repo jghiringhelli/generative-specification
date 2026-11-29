@@ -25,10 +25,10 @@ A CLI tool that prompts for input when run in a pipeline, or exits 0 on error, w
 
 | Gate | Why it matters here |
 |---|---|
-| [conventional-commits](../quality-gates/gates/conventional-commits.yaml) | CLI tools installed globally; users need reliable changelog for upgrade decisions |
-| [no-hardcoded-secrets](../quality-gates/gates/no-hardcoded-secrets.yaml) | API keys embedded in CLI binaries are a common leak vector |
-| [environment-variables-config](../quality-gates/gates/environment-variables-config.yaml) | Endpoints, timeouts, output formats must be configurable via env |
-| [coverage-threshold-80](../quality-gates/gates/coverage-threshold-80.yaml) | Business logic in CLI tools is pure and highly testable |
+| [conventional-commits](https://github.com/pragma-works/quality-gates/blob/master/gates/universal/conventional-commits.yaml) | CLI tools installed globally; users need reliable changelog for upgrade decisions |
+| [no-hardcoded-secrets](https://github.com/pragma-works/quality-gates/blob/master/gates/security/no-hardcoded-secrets.yaml) | API keys embedded in CLI binaries are a common leak vector |
+| [environment-variables-config](https://github.com/pragma-works/quality-gates/blob/master/gates/environment-hygiene/environment-variables-config.yaml) | Endpoints, timeouts, output formats must be configurable via env |
+| [coverage-threshold-80](https://github.com/pragma-works/quality-gates/blob/master/gates/test-quality/coverage-threshold-80.yaml) | Business logic in CLI tools is pure and highly testable |
 
 ### Domain-Specific Gates Needed (Contribution Targets)
 

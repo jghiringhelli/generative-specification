@@ -98,11 +98,11 @@ repeat them.]
 
 ### Step 3: Apply quality gates
 
-Copy the relevant gates from this repository's [`quality-gates/gates/`](https://github.com/jghiringhelli/generative-specification/tree/main/quality-gates/gates) into your project's `.forgecraft/gates/` directory, or reference them in your CI pipeline. Start with:
+Copy the relevant gates from this repository's [`quality-gates/gates/`](https://github.com/pragma-works/quality-gates/tree/master/gates) into your project, or reference them in your CI pipeline. Start with:
 
-- [`conventional-commits.yaml`](quality-gates/gates/conventional-commits.yaml) — enforces commit discipline
-- [`adr-files-emitted.yaml`](quality-gates/gates/adr-files-emitted.yaml) — ensures decisions are documented
-- [`jest-no-failed-tests.yaml`](quality-gates/gates/jest-no-failed-tests.yaml) — if you use Jest
+- [`conventional-commits.yaml`](https://github.com/pragma-works/quality-gates/blob/master/gates/universal/conventional-commits.yaml) — enforces commit discipline
+- [`adr-files-emitted.yaml`](https://github.com/pragma-works/quality-gates/blob/master/gates/documentation/adr-files-emitted.yaml) — ensures decisions are documented
+- [`jest-no-failed-tests.yaml`](https://github.com/pragma-works/quality-gates/blob/master/gates/test-quality/jest-no-failed-tests.yaml) — if you use Jest
 
 Then add the technology-specific gates for your stack.
 

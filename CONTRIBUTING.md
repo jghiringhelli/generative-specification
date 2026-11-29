@@ -13,7 +13,7 @@ Pick one:
 
 1. **Tell us what is unclear.** Read one page ([the rubric](https://genspec.dev/method/rubric/) is a good start) and open a "Something is unclear" issue. This is a real contribution; it improves the page.
 2. **Take a labelled issue.** Issues labelled [`first contribution`](https://github.com/jghiringhelli/generative-specification/labels/first%20contribution) are small, scoped and have a stated finish line.
-3. **Propose a quality gate.** One YAML file, one property. See [how to contribute a gate](quality-gates/CONTRIBUTING.md).
+3. **Propose a quality gate.** One YAML file, one property. See [how to contribute a gate](https://github.com/pragma-works/quality-gates/blob/master/CONTRIBUTING.md).
 4. **Re-run an experiment** and report the result, including a null result. See the [experiment publishing playbook](docs/white-paper/EXPERIMENT-PUBLISHING-PLAYBOOK.md).
 
 ## The one question

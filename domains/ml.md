@@ -25,10 +25,10 @@ The quality question for ML is not "does the code run" — it is "does the model
 
 | Gate | Why it matters here |
 |---|---|
-| [coverage-threshold-80](../quality-gates/gates/coverage-threshold-80.yaml) | Pipeline logic (preprocessing, feature engineering) is testable |
-| [no-hardcoded-secrets](../quality-gates/gates/no-hardcoded-secrets.yaml) | Model registry credentials, data warehouse keys |
-| [environment-variables-config](../quality-gates/gates/environment-variables-config.yaml) | Model endpoints, evaluation thresholds, feature toggles |
-| [conventional-commits](../quality-gates/gates/conventional-commits.yaml) | Model versioning requires traceable experiment history |
+| [coverage-threshold-80](https://github.com/pragma-works/quality-gates/blob/master/gates/test-quality/coverage-threshold-80.yaml) | Pipeline logic (preprocessing, feature engineering) is testable |
+| [no-hardcoded-secrets](https://github.com/pragma-works/quality-gates/blob/master/gates/security/no-hardcoded-secrets.yaml) | Model registry credentials, data warehouse keys |
+| [environment-variables-config](https://github.com/pragma-works/quality-gates/blob/master/gates/environment-hygiene/environment-variables-config.yaml) | Model endpoints, evaluation thresholds, feature toggles |
+| [conventional-commits](https://github.com/pragma-works/quality-gates/blob/master/gates/universal/conventional-commits.yaml) | Model versioning requires traceable experiment history |
 
 ### Domain-Specific Gates Needed (Contribution Targets)
 
