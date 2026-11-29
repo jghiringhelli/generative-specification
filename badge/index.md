@@ -17,10 +17,10 @@ This is a declaration made by the people who own the repository. Nobody here che
 Add this line to your README:
 
 ```markdown
-[![Built with GS](https://genspec.dev/assets/images/badges/built-with-gs.svg)](https://genspec.dev/start/)
+[![Built with GS](https://genspec.dev/assets/images/badges/built-with-gs.svg)](https://genspec.dev/setup/)
 ```
 
-[![Built with GS](/assets/images/badges/built-with-gs.svg)](/start/)
+[![Built with GS](/assets/images/badges/built-with-gs.svg)](/setup/)
 
 It means one thing: the owners say they followed the method and wrote down how. It does not show a grade.
 
@@ -31,7 +31,7 @@ Put a file named `genspec.json` at the root of the repository:
 ```json
 {
   "declares": "built-with-gs",
-  "rubric_version": "<version of the rubric you used>",
+  "rubric_version": "<an identifier from /versions/, for example rubric-1.0>",
   "as_of": "<date>",
   "commit": "<commit the declaration refers to>",
   "declared_by": "<person or team>",
